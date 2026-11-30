@@ -1,6 +1,7 @@
 ---
 import "../styles.css";
 import SiteFooter from "../components/SiteFooter.astro";
+import CwlNavigation from "../components/CwlNavigation.astro";
 
 const releaseUrl = "https://github.com/CodeWorksLabs/brand-navigation/releases/tag/v1.0.0-rc.4";
 ---
@@ -12,15 +13,9 @@ const releaseUrl = "https://github.com/CodeWorksLabs/brand-navigation/releases/t
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content="Explore live demos for Discourse." />
     <title>Discourse Demos — CodeWorksLabs</title>
-  </head>
+  <link rel="icon" href="/favicon.png" type="image/png" /></head>
   <body>
-    <header>
-      <a class="wordmark" href="https://codeworkslabs.dev/" aria-label="CodeWorksLabs home"><span class="wordmark-mark" aria-hidden="true">CWL</span><span>CodeWorksLabs</span></a>
-      <div class="header-navs">
-        <nav aria-label="Primary navigation"><a href="https://codeworkslabs.dev/products/">Products</a><a href="https://codeworkslabs.dev/platforms/">Platforms</a><a href="https://demo.codeworkslabs.dev/">Demos</a><a href="https://docs.codeworkslabs.dev/">Docs</a></nav>
-        <nav class="utility-navigation" aria-label="Help and community"><a href="https://codeworkslabs.dev/blog/">Blog</a><a href="https://codeworkslabs.dev/support/">Support</a><a href="https://forum.codeworkslabs.dev/">Forum ↗</a></nav>
-      </div>
-    </header>
+    <CwlNavigation />
     <main>
       <section class="hero">
         <p>Discourse demos</p>
